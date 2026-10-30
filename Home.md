@@ -64,3 +64,5 @@ int main(int argc, char **argv) {
 cc -std=c11 -D_POSIX_C_SOURCE=200809L -I. example.c cupidconf.c -o example
 ./example config.conf
 ```
+
+- [Development](Development): build, test, format, and snapshot update workflow.
